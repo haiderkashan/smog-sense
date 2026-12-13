@@ -331,6 +331,20 @@ def load_observations(
         return load_fixture_observations(stations, start, now, domain="lahore")
 
     st_dir = Path(state_dir)
+    # Prefer full history of daily observation snapshots if available
+    obs_snaps = sorted((st_dir / "inputs" / "lahore").glob("obs_snapshot_*.parquet"))
+    if obs_snaps:
+        try:
+            snap_dfs = [pd.read_parquet(p) for p in obs_snaps]
+            combined = pd.concat(snap_dfs, ignore_index=True)
+            if not combined.empty:
+                dedup_cols = [c for c in ("location_id", "ts_utc") if c in combined.columns]
+                if dedup_cols:
+                    combined = combined.drop_duplicates(subset=dedup_cols, keep="last")
+                return combined
+        except Exception as e:
+            logger.warning(f"Failed to read obs_snapshot_* history: {e}")
+
     candidates = [
         st_dir / "inputs/obs_snapshot.parquet",
         st_dir / "obs/observations_hourly.parquet",
@@ -381,39 +395,54 @@ def run_shadow_scoring(
     dfs = [pd.read_parquet(f) for f in files]
     all_forecasts = pd.concat(dfs, ignore_index=True)
 
-    if issuance_date is None:
-        # Default to latest issuance in forecast log
-        latest_ts = all_forecasts["issuance_utc"].max()
-        issuance_date = pd.to_datetime(latest_ts, utc=True).strftime("%Y-%m-%d")
-
     # Load observations
     obs_df = load_observations(stage=stage_clean, state_dir=st_dir, obs_file=obs_file)
 
-    # Score
-    if stage_clean == "provisional":
-        scores_df = score_provisional(
-            issuance_date=issuance_date,
-            forecast_log_df=all_forecasts,
-            api_obs_df=obs_df,
+    if issuance_date is None:
+        all_dates = sorted(
+            pd.to_datetime(all_forecasts["issuance_utc"], utc=True).dt.strftime("%Y-%m-%d").unique()
         )
+        if not obs_df.empty and "ts_utc" in obs_df.columns:
+            max_obs_ts = pd.to_datetime(obs_df["ts_utc"], utc=True).max()
+            # Only score issuances whose 24h window has at least partially closed
+            target_dates = [
+                d for d in all_dates if pd.Timestamp(d, tz="UTC") + timedelta(hours=24) <= max_obs_ts
+            ]
+            if not target_dates:
+                target_dates = [all_dates[-1]]
+        else:
+            target_dates = [all_dates[-1]]
     else:
-        scores_df = score_settled(
-            issuance_date=issuance_date,
-            forecast_log_df=all_forecasts,
-            archive_obs_df=obs_df,
-        )
+        target_dates = [_normalize_issuance_date(issuance_date)]
 
-    # Persist
-    saved_path = save_score_log(
-        scores_df=scores_df,
-        issuance_date=issuance_date,
-        state_dir=st_dir,
-    )
+    total_new = 0
+    last_saved = ""
+    for dt_str in target_dates:
+        if stage_clean == "provisional":
+            scores_df = score_provisional(
+                issuance_date=dt_str,
+                forecast_log_df=all_forecasts,
+                api_obs_df=obs_df,
+            )
+        else:
+            scores_df = score_settled(
+                issuance_date=dt_str,
+                forecast_log_df=all_forecasts,
+                archive_obs_df=obs_df,
+            )
+
+        saved_path = save_score_log(
+            scores_df=scores_df,
+            issuance_date=dt_str,
+            state_dir=st_dir,
+        )
+        total_new += len(scores_df)
+        last_saved = str(saved_path)
 
     return {
         "status": "ok",
         "stage": stage_clean,
-        "issuance_date": _normalize_issuance_date(issuance_date),
-        "new_scores": len(scores_df),
-        "saved_path": str(saved_path),
+        "issuance_date": target_dates[-1],
+        "new_scores": total_new,
+        "saved_path": last_saved,
     }
