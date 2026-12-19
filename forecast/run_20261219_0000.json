@@ -1,0 +1,3795 @@
+{
+  "schema_version": "1.0",
+  "issuance_utc": "2026-12-19T00:00:00Z",
+  "generated_at_utc": "2026-12-19T05:20:08Z",
+  "data_cutoff_utc": "2026-12-18T19:00:00Z",
+  "domain": {
+    "id": "lahore",
+    "name": {
+      "en": "Lahore",
+      "ur": "\u0644\u0627\u06c1\u0648\u0631"
+    },
+    "centroid": {
+      "lat": 31.5204,
+      "lon": 74.3587
+    },
+    "timezone": "Asia/Karachi"
+  },
+  "mode": "baseline_only",
+  "mode_reason": "Automated pipeline run",
+  "model": {
+    "id": "m1_cams_raw",
+    "version": "baseline",
+    "git_sha": "unknown",
+    "calibrated": false,
+    "adaptation_status": "skipped_n0"
+  },
+  "aqi_scheme": "us_epa_2024_pm25_24h",
+  "horizons": [
+    {
+      "lead_h": 24,
+      "window_start_utc": "2026-12-19T00:00:00Z",
+      "window_end_utc": "2026-12-20T00:00:00Z",
+      "window_start_local": "2026-12-19T05:00:00+05:00",
+      "window_end_local": "2026-12-20T05:00:00+05:00",
+      "quantiles_ugm3": {
+        "q05": 106.05417034128773,
+        "q10": 106.05417034128773,
+        "q25": 106.05417034128773,
+        "q50": 106.05417034128773,
+        "q75": 106.05417034128773,
+        "q90": 106.05417034128773,
+        "q95": 106.05417034128773
+      },
+      "category": {
+        "lower_q10": "unhealthy",
+        "median_q50": "unhealthy",
+        "upper_q90": "unhealthy"
+      },
+      "probabilities": {
+        "by_category": {
+          "good": 0.0,
+          "moderate": 0.0,
+          "usg": 0.0,
+          "unhealthy": 1.0,
+          "very_unhealthy": 0.0,
+          "hazardous": 0.0
+        },
+        "exceed": [
+          {
+            "threshold_ugm3": 55.5,
+            "probability": 1.0
+          },
+          {
+            "threshold_ugm3": 125.5,
+            "probability": 0.0
+          },
+          {
+            "threshold_ugm3": 225.5,
+            "probability": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "lead_h": 48,
+      "window_start_utc": "2026-12-20T00:00:00Z",
+      "window_end_utc": "2026-12-21T00:00:00Z",
+      "window_start_local": "2026-12-20T05:00:00+05:00",
+      "window_end_local": "2026-12-21T05:00:00+05:00",
+      "quantiles_ugm3": {
+        "q05": 109.59768783839178,
+        "q10": 109.59768783839178,
+        "q25": 109.59768783839178,
+        "q50": 109.59768783839178,
+        "q75": 109.59768783839178,
+        "q90": 109.59768783839178,
+        "q95": 109.59768783839178
+      },
+      "category": {
+        "lower_q10": "unhealthy",
+        "median_q50": "unhealthy",
+        "upper_q90": "unhealthy"
+      },
+      "probabilities": {
+        "by_category": {
+          "good": 0.0,
+          "moderate": 0.0,
+          "usg": 0.0,
+          "unhealthy": 1.0,
+          "very_unhealthy": 0.0,
+          "hazardous": 0.0
+        },
+        "exceed": [
+          {
+            "threshold_ugm3": 55.5,
+            "probability": 1.0
+          },
+          {
+            "threshold_ugm3": 125.5,
+            "probability": 0.0
+          },
+          {
+            "threshold_ugm3": 225.5,
+            "probability": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "lead_h": 72,
+      "window_start_utc": "2026-12-21T00:00:00Z",
+      "window_end_utc": "2026-12-22T00:00:00Z",
+      "window_start_local": "2026-12-21T05:00:00+05:00",
+      "window_end_local": "2026-12-22T05:00:00+05:00",
+      "quantiles_ugm3": {
+        "q05": 97.89615987587251,
+        "q10": 97.89615987587251,
+        "q25": 97.89615987587251,
+        "q50": 97.89615987587251,
+        "q75": 97.89615987587251,
+        "q90": 97.89615987587251,
+        "q95": 97.89615987587251
+      },
+      "category": {
+        "lower_q10": "unhealthy",
+        "median_q50": "unhealthy",
+        "upper_q90": "unhealthy"
+      },
+      "probabilities": {
+        "by_category": {
+          "good": 0.0,
+          "moderate": 0.0,
+          "usg": 0.0,
+          "unhealthy": 1.0,
+          "very_unhealthy": 0.0,
+          "hazardous": 0.0
+        },
+        "exceed": [
+          {
+            "threshold_ugm3": 55.5,
+            "probability": 1.0
+          },
+          {
+            "threshold_ugm3": 125.5,
+            "probability": 0.0
+          },
+          {
+            "threshold_ugm3": 225.5,
+            "probability": 0.0
+          }
+        ]
+      }
+    }
+  ],
+  "stations": [
+    {
+      "point_id": "station:8664",
+      "name": "US Diplomatic Post: Lahore",
+      "lat": 31.560078,
+      "lon": 74.33589,
+      "is_reference": true,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 103.32159545977974,
+          "q50": 103.32159545977974,
+          "q90": 103.32159545977974,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.95613235609567,
+          "q50": 107.95613235609567,
+          "q90": 107.95613235609567,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 95.92561352738778,
+          "q50": 95.92561352738778,
+          "q90": 95.92561352738778,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:1894641",
+      "name": "Lahore",
+      "lat": 31.54815,
+      "lon": 74.34396,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 104.14359580783692,
+          "q50": 104.14359580783692,
+          "q90": 104.14359580783692,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.49470272270332,
+          "q50": 108.49470272270332,
+          "q90": 108.49470272270332,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 96.54758877752,
+          "q50": 96.54758877752,
+          "q90": 96.54758877752,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4515157",
+      "name": "Barki, Lahore",
+      "lat": 31.4591591,
+      "lon": 74.5396309,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 107.49639220520686,
+          "q50": 107.49639220520686,
+          "q90": 107.49639220520686,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 116.46986778286072,
+          "q50": 116.46986778286072,
+          "q90": 116.46986778286072,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 105.8754192776279,
+          "q50": 105.8754192776279,
+          "q90": 105.8754192776279,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4527035",
+      "name": "Civil Secretariat",
+      "lat": 31.565942,
+      "lon": 74.2993626,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 102.74128941274425,
+          "q50": 102.74128941274425,
+          "q90": 102.74128941274425,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 106.43849233451071,
+          "q50": 106.43849233451071,
+          "q90": 106.43849233451071,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 94.66701862229877,
+          "q50": 94.66701862229877,
+          "q90": 94.66701862229877,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4527173",
+      "name": "Learning Alliance Intl. DHA",
+      "lat": 31.525621,
+      "lon": 74.436078,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 105.43116094762509,
+          "q50": 105.43116094762509,
+          "q90": 105.43116094762509,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 112.53812640786668,
+          "q50": 112.53812640786668,
+          "q90": 112.53812640786668,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 100.29287256411133,
+          "q50": 100.29287256411133,
+          "q90": 100.29287256411133,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4527306",
+      "name": "FOOT & MOUTH DISEASE RESEARCH CENTRE",
+      "lat": 31.53574,
+      "lon": 74.43538,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 104.79274078302247,
+          "q50": 104.79274078302247,
+          "q90": 104.79274078302247,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 112.36947715264705,
+          "q50": 112.36947715264705,
+          "q90": 112.36947715264705,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 99.9380113544778,
+          "q50": 99.9380113544778,
+          "q90": 99.9380113544778,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4527402",
+      "name": "HBFC Society, DHA Phase 5 (Hussainy House)",
+      "lat": 31.4571645,
+      "lon": 74.4106586,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 110.3638396163322,
+          "q50": 110.3638396163322,
+          "q90": 110.3638396163322,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 112.75192554721724,
+          "q50": 112.75192554721724,
+          "q90": 112.75192554721724,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 101.68484701494788,
+          "q50": 101.68484701494788,
+          "q90": 101.68484701494788,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4535267",
+      "name": "Gajju Matta (Kahna)",
+      "lat": 31.377378,
+      "lon": 74.350574,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 115.33476853731713,
+          "q50": 115.33476853731713,
+          "q90": 115.33476853731713,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 112.01730583104252,
+          "q50": 112.01730583104252,
+          "q90": 112.01730583104252,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 102.27671982013648,
+          "q50": 102.27671982013648,
+          "q90": 102.27671982013648,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4554729",
+      "name": "Sandha Road",
+      "lat": 31.562302,
+      "lon": 74.3027031,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 102.99097741207328,
+          "q50": 102.99097741207328,
+          "q90": 102.99097741207328,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 106.63507114656034,
+          "q50": 106.63507114656034,
+          "q90": 106.63507114656034,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 94.87672819099468,
+          "q50": 94.87672819099468,
+          "q90": 94.87672819099468,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4555745",
+      "name": "Ravi Road",
+      "lat": 31.602875,
+      "lon": 74.300927,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 100.49505854865646,
+          "q50": 100.49505854865646,
+          "q90": 100.49505854865646,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 105.89790530599056,
+          "q50": 105.89790530599056,
+          "q90": 105.89790530599056,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 93.6131654679773,
+          "q50": 93.6131654679773,
+          "q90": 93.6131654679773,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4557686",
+      "name": "Shalimar Town",
+      "lat": 31.574289,
+      "lon": 74.447898,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 102.1719509937172,
+          "q50": 102.1719509937172,
+          "q90": 102.1719509937172,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 112.42835604494985,
+          "q50": 112.42835604494985,
+          "q90": 112.42835604494985,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 99.1582507005456,
+          "q50": 99.1582507005456,
+          "q90": 99.1582507005456,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4565933",
+      "name": "IEEE, Punjab University, LHR",
+      "lat": 31.495322,
+      "lon": 74.295056,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 107.18644647248841,
+          "q50": 107.18644647248841,
+          "q90": 107.18644647248841,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.5862647993921,
+          "q50": 107.5862647993921,
+          "q90": 107.5862647993921,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 96.68851828572592,
+          "q50": 96.68851828572592,
+          "q90": 96.68851828572592,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4566427",
+      "name": "Johar Town",
+      "lat": 31.460056,
+      "lon": 74.280672,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 109.28379567831875,
+          "q50": 109.28379567831875,
+          "q90": 109.28379567831875,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.67393790028059,
+          "q50": 107.67393790028059,
+          "q90": 107.67393790028059,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.2849400744988,
+          "q50": 97.2849400744988,
+          "q90": 97.2849400744988,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4568423",
+      "name": "Model Town",
+      "lat": 31.491676,
+      "lon": 74.313288,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 107.56641938067634,
+          "q50": 107.56641938067634,
+          "q90": 107.56641938067634,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.36891219802463,
+          "q50": 108.36891219802463,
+          "q90": 108.36891219802463,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.38247178366301,
+          "q50": 97.38247178366301,
+          "q90": 97.38247178366301,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4605119",
+      "name": "College Road",
+      "lat": 31.421799,
+      "lon": 74.274837,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 111.62213092574102,
+          "q50": 111.62213092574102,
+          "q90": 111.62213092574102,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.14763239734053,
+          "q50": 108.14763239734053,
+          "q90": 108.14763239734053,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 98.22784459235642,
+          "q50": 98.22784459235642,
+          "q90": 98.22784459235642,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4608421",
+      "name": "Assistant Commissioner Office, Allama Iqbal ",
+      "lat": 31.47188,
+      "lon": 74.239512,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 108.17521581919628,
+          "q50": 108.17521581919628,
+          "q90": 108.17521581919628,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 105.8340807402224,
+          "q50": 105.8340807402224,
+          "q90": 105.8340807402224,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 95.58610100393048,
+          "q50": 95.58610100393048,
+          "q90": 95.58610100393048,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4609261",
+      "name": "Pajian, Raiwind",
+      "lat": 31.299695,
+      "lon": 74.22505,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 118.50458332101731,
+          "q50": 118.50458332101731,
+          "q90": 118.50458332101731,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.35216187234543,
+          "q50": 108.35216187234543,
+          "q90": 108.35216187234543,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 99.92188027744852,
+          "q50": 99.92188027744852,
+          "q90": 99.92188027744852,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4609353",
+      "name": "Kahna Hospital ",
+      "lat": 31.371023502439286,
+      "lon": 74.36487268127355,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 115.92937655242531,
+          "q50": 115.92937655242531,
+          "q90": 115.92937655242531,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 112.71592764233073,
+          "q50": 112.71592764233073,
+          "q90": 112.71592764233073,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 103.0011188066117,
+          "q50": 103.0011188066117,
+          "q90": 103.0011188066117,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4618814",
+      "name": "Gulberg III",
+      "lat": 31.508051,
+      "lon": 74.337544,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 106.70352831077257,
+          "q50": 106.70352831077257,
+          "q90": 106.70352831077257,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 109.00870979113431,
+          "q50": 109.00870979113431,
+          "q90": 109.00870979113431,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.63542067076894,
+          "q50": 97.63542067076894,
+          "q90": 97.63542067076894,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4698865",
+      "name": "Cantonment",
+      "lat": 31.539422,
+      "lon": 74.413792,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 104.87164651233063,
+          "q50": 104.87164651233063,
+          "q90": 104.87164651233063,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 111.41184604966342,
+          "q50": 111.41184604966342,
+          "q90": 111.41184604966342,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 99.0292224243318,
+          "q50": 99.0292224243318,
+          "q90": 99.0292224243318,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4699919",
+      "name": "Pak Arab",
+      "lat": 31.418387,
+      "lon": 74.345283,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 112.5996854119317,
+          "q50": 112.5996854119317,
+          "q90": 112.5996854119317,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 111.02166576565419,
+          "q50": 111.02166576565419,
+          "q90": 111.02166576565419,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 100.76554822416608,
+          "q50": 100.76554822416608,
+          "q90": 100.76554822416608,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4700982",
+      "name": "Samanabad",
+      "lat": 31.541983,
+      "lon": 74.298065,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 104.25289723701867,
+          "q50": 104.25289723701867,
+          "q90": 104.25289723701867,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 106.83487444481064,
+          "q50": 106.83487444481064,
+          "q90": 106.83487444481064,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 95.36020485812514,
+          "q50": 95.36020485812514,
+          "q90": 95.36020485812514,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:4757305",
+      "name": "Forman Christian College & Chartered University",
+      "lat": 31.521146,
+      "lon": 74.333954,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 105.82913442298559,
+          "q50": 105.82913442298559,
+          "q90": 105.82913442298559,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.62008478584384,
+          "q50": 108.62008478584384,
+          "q90": 108.62008478584384,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.10632149382404,
+          "q50": 97.10632149382404,
+          "q90": 97.10632149382404,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:5371017",
+      "name": "Thokar Niaz Baig",
+      "lat": 31.473135638585408,
+      "lon": 74.23981655978756,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 108.10098996904628,
+          "q50": 108.10098996904628,
+          "q90": 108.10098996904628,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 105.82338483887742,
+          "q50": 105.82338483887742,
+          "q90": 105.82338483887742,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 95.56033109296804,
+          "q50": 95.56033109296804,
+          "q90": 95.56033109296804,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6093552",
+      "name": "Test Device",
+      "lat": 31.485304,
+      "lon": 74.341333,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 108.20993196786276,
+          "q50": 108.20993196786276,
+          "q90": 108.20993196786276,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 109.58981838169503,
+          "q50": 109.58981838169503,
+          "q90": 109.58981838169503,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 98.48363712523762,
+          "q50": 98.48363712523762,
+          "q90": 98.48363712523762,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6125629",
+      "name": "ARC, Lahore",
+      "lat": 31.522056,
+      "lon": 74.314944,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 105.63560775623603,
+          "q50": 105.63560775623603,
+          "q90": 105.63560775623603,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.86299355074284,
+          "q50": 107.86299355074284,
+          "q90": 107.86299355074284,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 96.48996967488902,
+          "q50": 96.48996967488902,
+          "q90": 96.48996967488902,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135289",
+      "name": "Bedian Thethar Rd LHE",
+      "lat": 31.4139,
+      "lon": 74.4581,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 112.04550829822567,
+          "q50": 112.04550829822567,
+          "q90": 112.04550829822567,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 114.56211862936588,
+          "q50": 114.56211862936588,
+          "q90": 114.56211862936588,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 104.61368863741775,
+          "q50": 104.61368863741775,
+          "q90": 104.61368863741775,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135293",
+      "name": "B Block, Phase 5, DHA",
+      "lat": 31.4646,
+      "lon": 74.4204,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 109.6692772941143,
+          "q50": 109.6692772941143,
+          "q90": 109.6692772941143,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 112.91092086987858,
+          "q50": 112.91092086987858,
+          "q90": 112.91092086987858,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 101.75836763917654,
+          "q50": 101.75836763917654,
+          "q90": 101.75836763917654,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135295",
+      "name": "Pakistan Engineering Services (Pvt) Ltd.",
+      "lat": 31.4671,
+      "lon": 74.4169,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 109.57769552619027,
+          "q50": 109.57769552619027,
+          "q90": 109.57769552619027,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 112.76377796739284,
+          "q50": 112.76377796739284,
+          "q90": 112.76377796739284,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 101.55848126949716,
+          "q50": 101.55848126949716,
+          "q90": 101.55848126949716,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135299",
+      "name": "Yani Home",
+      "lat": 31.4788,
+      "lon": 74.4726,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 107.71775176801405,
+          "q50": 107.71775176801405,
+          "q90": 107.71775176801405,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 114.36284164785633,
+          "q50": 114.36284164785633,
+          "q90": 114.36284164785633,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 103.05454813229716,
+          "q50": 103.05454813229716,
+          "q90": 103.05454813229716,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135301",
+      "name": "Grand Charter School",
+      "lat": 31.4721,
+      "lon": 74.3192,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 108.87073784594914,
+          "q50": 108.87073784594914,
+          "q90": 108.87073784594914,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.96933758814176,
+          "q50": 108.96933758814176,
+          "q90": 108.96933758814176,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 98.18372812036709,
+          "q50": 98.18372812036709,
+          "q90": 98.18372812036709,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135306",
+      "name": "Askari 10",
+      "lat": 31.5353,
+      "lon": 74.4172,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 105.09259295454486,
+          "q50": 105.09259295454486,
+          "q90": 105.09259295454486,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 111.62434772953003,
+          "q50": 111.62434772953003,
+          "q90": 111.62434772953003,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 99.29137401557857,
+          "q50": 99.29137401557857,
+          "q90": 99.29137401557857,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135309",
+      "name": "Scarsdale International School",
+      "lat": 31.4637,
+      "lon": 74.3749,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 109.92220998642433,
+          "q50": 109.92220998642433,
+          "q90": 109.92220998642433,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 111.32622471889646,
+          "q50": 111.32622471889646,
+          "q90": 111.32622471889646,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 100.28309887787248,
+          "q50": 100.28309887787248,
+          "q90": 100.28309887787248,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135313",
+      "name": "Ghazi Road Interchange",
+      "lat": 31.489402,
+      "lon": 74.4176706,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 108.0980682526864,
+          "q50": 108.0980682526864,
+          "q90": 108.0980682526864,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 112.41328799091228,
+          "q50": 112.41328799091228,
+          "q90": 112.41328799091228,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 100.84001388866007,
+          "q50": 100.84001388866007,
+          "q90": 100.84001388866007,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135316",
+      "name": "FF Pakistan",
+      "lat": 31.4714,
+      "lon": 74.2879,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 108.63636937570634,
+          "q50": 108.63636937570634,
+          "q90": 108.63636937570634,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.74927670992456,
+          "q50": 107.74927670992456,
+          "q90": 107.74927670992456,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.18208173900514,
+          "q50": 97.18208173900514,
+          "q90": 97.18208173900514,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135318",
+      "name": "WWF-PAKISTAN",
+      "lat": 31.4853,
+      "lon": 74.3415,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 108.21159760540404,
+          "q50": 108.21159760540404,
+          "q90": 108.21159760540404,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 109.5964523385217,
+          "q50": 109.5964523385217,
+          "q90": 109.5964523385217,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 98.48914390052987,
+          "q50": 98.48914390052987,
+          "q90": 98.48914390052987,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135319",
+      "name": "Revenue Employees Coop Housing Society",
+      "lat": 31.4485,
+      "lon": 74.288,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 110.08049663675904,
+          "q50": 110.08049663675904,
+          "q90": 110.08049663675904,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.17762998049905,
+          "q50": 108.17762998049905,
+          "q90": 108.17762998049905,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.87609615305986,
+          "q50": 97.87609615305986,
+          "q90": 97.87609615305986,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135320",
+      "name": "Model Town A LHE",
+      "lat": 31.4784,
+      "lon": 74.3238,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 108.50642929553099,
+          "q50": 108.50642929553099,
+          "q90": 108.50642929553099,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 109.03164006069358,
+          "q50": 109.03164006069358,
+          "q90": 109.03164006069358,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 98.13599120953506,
+          "q50": 98.13599120953506,
+          "q90": 98.13599120953506,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135323",
+      "name": "Gurumangat Rd B LHE",
+      "lat": 31.5047,
+      "lon": 74.358,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 107.07853699575305,
+          "q50": 107.07853699575305,
+          "q90": 107.07853699575305,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 109.87188477209105,
+          "q50": 109.87188477209105,
+          "q90": 109.87188477209105,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 98.38711711031867,
+          "q50": 98.38711711031867,
+          "q90": 98.38711711031867,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135324",
+      "name": "Shadman Market B LHE",
+      "lat": 31.5406,
+      "lon": 74.331,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 104.551684859918,
+          "q50": 104.551684859918,
+          "q90": 104.551684859918,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.13657375409916,
+          "q50": 108.13657375409916,
+          "q90": 108.13657375409916,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 96.39841285707307,
+          "q50": 96.39841285707307,
+          "q90": 96.39841285707307,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135326",
+      "name": "Ferozepur Rd A LHE",
+      "lat": 31.4766,
+      "lon": 74.344,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 108.79863407876678,
+          "q50": 108.79863407876678,
+          "q90": 108.79863407876678,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 109.86050746142298,
+          "q50": 109.86050746142298,
+          "q90": 109.86050746142298,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 98.84939996714957,
+          "q50": 98.84939996714957,
+          "q90": 98.84939996714957,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135328",
+      "name": "Honda Gateway",
+      "lat": 31.4515,
+      "lon": 74.2098,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 109.13717949562943,
+          "q50": 109.13717949562943,
+          "q90": 109.13717949562943,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 105.0260583171832,
+          "q50": 105.0260583171832,
+          "q90": 105.0260583171832,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 95.17308678848906,
+          "q50": 95.17308678848906,
+          "q90": 95.17308678848906,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135329",
+      "name": "LAS Lahore",
+      "lat": 31.5466,
+      "lon": 74.3538,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 104.30536429208955,
+          "q50": 104.30536429208955,
+          "q90": 104.30536429208955,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.90490492953734,
+          "q50": 108.90490492953734,
+          "q90": 108.90490492953734,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 96.89290104354285,
+          "q50": 96.89290104354285,
+          "q90": 96.89290104354285,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135330",
+      "name": "University of Central Punjab",
+      "lat": 31.4469,
+      "lon": 74.2677,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 109.9821481632333,
+          "q50": 109.9821481632333,
+          "q90": 109.9821481632333,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.40270733298667,
+          "q50": 107.40270733298667,
+          "q90": 107.40270733298667,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.24285293212525,
+          "q50": 97.24285293212525,
+          "q90": 97.24285293212525,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135333",
+      "name": "Trinity School Lahore",
+      "lat": 31.4746,
+      "lon": 74.2786,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 108.3528064134726,
+          "q50": 108.3528064134726,
+          "q90": 108.3528064134726,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.32383016592091,
+          "q50": 107.32383016592091,
+          "q90": 107.32383016592091,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 96.78250959442543,
+          "q50": 96.78250959442543,
+          "q90": 96.78250959442543,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135336",
+      "name": "Syed Maratib Ali Road",
+      "lat": 31.5287712,
+      "lon": 74.3454402,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 105.41440874121314,
+          "q50": 105.41440874121314,
+          "q90": 105.41440874121314,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.92170609512918,
+          "q50": 108.92170609512918,
+          "q90": 108.92170609512918,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.21605090849897,
+          "q50": 97.21605090849897,
+          "q90": 97.21605090849897,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135340",
+      "name": "Tufail Road near Rahat Bakery",
+      "lat": 31.5298,
+      "lon": 74.3776,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 105.56618658500007,
+          "q50": 105.56618658500007,
+          "q90": 105.56618658500007,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 110.1512898167436,
+          "q50": 110.1512898167436,
+          "q90": 110.1512898167436,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 98.16781733115327,
+          "q50": 98.16781733115327,
+          "q90": 98.16781733115327,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135343",
+      "name": "Powerzone head office",
+      "lat": 31.393,
+      "lon": 74.2408,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 113.02279601384778,
+          "q50": 113.02279601384778,
+          "q90": 113.02279601384778,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.31123772204417,
+          "q50": 107.31123772204417,
+          "q90": 107.31123772204417,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.87516418525752,
+          "q50": 97.87516418525752,
+          "q90": 97.87516418525752,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135344",
+      "name": "Kickstart MM Alam",
+      "lat": 31.5051,
+      "lon": 74.3486,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 106.97993957279535,
+          "q50": 106.97993957279535,
+          "q90": 106.97993957279535,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 109.49685776203518,
+          "q50": 109.49685776203518,
+          "q90": 109.49685776203518,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 98.07792764913671,
+          "q50": 98.07792764913671,
+          "q90": 98.07792764913671,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135348",
+      "name": "HC - Askari 10",
+      "lat": 31.5307,
+      "lon": 74.4115,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 105.48200962850323,
+          "q50": 105.48200962850323,
+          "q90": 105.48200962850323,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 111.47048105957197,
+          "q50": 111.47048105957197,
+          "q90": 111.47048105957197,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 99.23887716894296,
+          "q50": 99.23887716894296,
+          "q90": 99.23887716894296,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135349",
+      "name": "Diamond Paint industries PVT LTD.",
+      "lat": 31.4598,
+      "lon": 74.329,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 109.75142690116247,
+          "q50": 109.75142690116247,
+          "q90": 109.75142690116247,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 109.58816682543572,
+          "q50": 109.58816682543572,
+          "q90": 109.58816682543572,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 98.89288820894944,
+          "q50": 98.89288820894944,
+          "q90": 98.89288820894944,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135350",
+      "name": "NPPMCL",
+      "lat": 31.5182,
+      "lon": 74.3508,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 106.14140324264706,
+          "q50": 106.14140324264706,
+          "q90": 106.14140324264706,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 109.33220301071105,
+          "q50": 109.33220301071105,
+          "q90": 109.33220301071105,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.72285201828085,
+          "q50": 97.72285201828085,
+          "q90": 97.72285201828085,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135351",
+      "name": "Hiking & Mountaineering Club GCU Lahore",
+      "lat": 31.5741,
+      "lon": 74.308,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 102.26864184009719,
+          "q50": 102.26864184009719,
+          "q90": 102.26864184009719,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 106.61827678626344,
+          "q50": 106.61827678626344,
+          "q90": 106.61827678626344,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 94.66857177503033,
+          "q50": 94.66857177503033,
+          "q90": 94.66857177503033,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135353",
+      "name": "The University of Lahore",
+      "lat": 31.3912,
+      "lon": 74.2414,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 113.14025411693699,
+          "q50": 113.14025411693699,
+          "q90": 113.14025411693699,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.36788693101259,
+          "q50": 107.36788693101259,
+          "q90": 107.36788693101259,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.94776961813783,
+          "q50": 97.94776961813783,
+          "q90": 97.94776961813783,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135356",
+      "name": "W.R",
+      "lat": 31.4761,
+      "lon": 74.405,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 109.22220136911012,
+          "q50": 109.22220136911012,
+          "q90": 109.22220136911012,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 112.23308598173509,
+          "q50": 112.23308598173509,
+          "q90": 112.23308598173509,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 100.8561554223084,
+          "q50": 100.8561554223084,
+          "q90": 100.8561554223084,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135357",
+      "name": "VTS",
+      "lat": 31.5083,
+      "lon": 74.321,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 106.56193582540855,
+          "q50": 106.56193582540855,
+          "q90": 106.56193582540855,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.35795182017215,
+          "q50": 108.35795182017215,
+          "q90": 108.35795182017215,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.10816636537508,
+          "q50": 97.10816636537508,
+          "q90": 97.10816636537508,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135360",
+      "name": "Allama Iqbal Town B LHE",
+      "lat": 31.5169,
+      "lon": 74.2849,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 105.74715952339704,
+          "q50": 105.74715952339704,
+          "q90": 105.74715952339704,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 106.78915284670965,
+          "q50": 106.78915284670965,
+          "q90": 106.78915284670965,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 95.71655286556098,
+          "q50": 95.71655286556098,
+          "q90": 95.71655286556098,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135364",
+      "name": "CERP Office",
+      "lat": 31.5236,
+      "lon": 74.3524,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 105.80000885822626,
+          "q50": 105.80000885822626,
+          "q90": 105.80000885822626,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 109.29113499525594,
+          "q50": 109.29113499525594,
+          "q90": 109.29113499525594,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.5972686101091,
+          "q50": 97.5972686101091,
+          "q90": 97.5972686101091,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135366",
+      "name": "Phase8-DHA",
+      "lat": 31.52903121887204,
+      "lon": 74.4381257796822,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 105.18084879442738,
+          "q50": 105.18084879442738,
+          "q90": 105.18084879442738,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 112.57358761554717,
+          "q50": 112.57358761554717,
+          "q90": 112.57358761554717,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 100.25572532366448,
+          "q50": 100.25572532366448,
+          "q90": 100.25572532366448,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135368",
+      "name": "FF Pakistan - 1",
+      "lat": 31.4551,
+      "lon": 74.437,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 109.9330552419055,
+          "q50": 109.9330552419055,
+          "q90": 109.9330552419055,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 113.53834535637706,
+          "q50": 113.53834535637706,
+          "q90": 113.53834535637706,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 102.61927934258243,
+          "q50": 102.61927934258243,
+          "q90": 102.61927934258243,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135370",
+      "name": "Burki Rd B LHE",
+      "lat": 31.5332,
+      "lon": 74.4504,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 104.72874979079933,
+          "q50": 104.72874979079933,
+          "q90": 104.72874979079933,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 113.02045486241961,
+          "q50": 113.02045486241961,
+          "q90": 113.02045486241961,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 100.56549277764337,
+          "q50": 100.56549277764337,
+          "q90": 100.56549277764337,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135373",
+      "name": "Climate Finance Pakistan (PakAirQuality)",
+      "lat": 31.5378,
+      "lon": 74.3441,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 104.81782725267885,
+          "q50": 104.81782725267885,
+          "q90": 104.81782725267885,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.69747174734111,
+          "q50": 108.69747174734111,
+          "q90": 108.69747174734111,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 96.88461474726735,
+          "q50": 96.88461474726735,
+          "q90": 96.88461474726735,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135374",
+      "name": "Near Ada Plot, Raiwind Road",
+      "lat": 31.3766,
+      "lon": 74.2379,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 113.99241849469892,
+          "q50": 113.99241849469892,
+          "q90": 113.99241849469892,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.49092168669421,
+          "q50": 107.49092168669421,
+          "q90": 107.49092168669421,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 98.2377286998797,
+          "q50": 98.2377286998797,
+          "q90": 98.2377286998797,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135377",
+      "name": "Johar Town B LHE",
+      "lat": 31.47,
+      "lon": 74.2611,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 108.48410879983074,
+          "q50": 108.48410879983074,
+          "q90": 108.48410879983074,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 106.71892514692753,
+          "q50": 106.71892514692753,
+          "q90": 106.71892514692753,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 96.34658890577678,
+          "q50": 96.34658890577678,
+          "q90": 96.34658890577678,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135421",
+      "name": "Model Town B LHE",
+      "lat": 31.4824,
+      "lon": 74.308,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 108.11446954588969,
+          "q50": 108.11446954588969,
+          "q90": 108.11446954588969,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.33526715684881,
+          "q50": 108.33526715684881,
+          "q90": 108.33526715684881,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.49975111457013,
+          "q50": 97.49975111457013,
+          "q90": 97.49975111457013,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135457",
+      "name": "GENERATION Pvt ltd",
+      "lat": 31.4081,
+      "lon": 74.3584,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 113.4165839066164,
+          "q50": 113.4165839066164,
+          "q90": 113.4165839066164,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 111.74267067793521,
+          "q50": 111.74267067793521,
+          "q90": 111.74267067793521,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 101.5552333420289,
+          "q50": 101.5552333420289,
+          "q90": 101.5552333420289,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135458",
+      "name": "Valancia Town Lahore",
+      "lat": 31.4096,
+      "lon": 74.2617,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 112.23843100444323,
+          "q50": 112.23843100444323,
+          "q90": 112.23843100444323,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.8468425787923,
+          "q50": 107.8468425787923,
+          "q90": 107.8468425787923,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 98.13165454165544,
+          "q50": 98.13165454165544,
+          "q90": 98.13165454165544,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135466",
+      "name": "The Bank of Punjab, Head Office, BOP Tower, Gulberg III.",
+      "lat": 31.508051,
+      "lon": 74.337544,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 106.70352831077257,
+          "q50": 106.70352831077257,
+          "q90": 106.70352831077257,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 109.00870979113431,
+          "q50": 109.00870979113431,
+          "q90": 109.00870979113431,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.63542067076894,
+          "q50": 97.63542067076894,
+          "q90": 97.63542067076894,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135473",
+      "name": "BAM,  Civil Secretariat",
+      "lat": 31.565942,
+      "lon": 74.299363,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 102.74129160880882,
+          "q50": 102.74129160880882,
+          "q90": 102.74129160880882,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 106.43850773427498,
+          "q50": 106.43850773427498,
+          "q90": 106.43850773427498,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 94.6670303585264,
+          "q50": 94.6670303585264,
+          "q90": 94.6670303585264,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135476",
+      "name": "AC OFFICE NISHTAR, GAJUMATA",
+      "lat": 31.377378,
+      "lon": 74.350574,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 115.33476853731713,
+          "q50": 115.33476853731713,
+          "q90": 115.33476853731713,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 112.01730583104252,
+          "q50": 112.01730583104252,
+          "q90": 112.01730583104252,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 102.27671982013648,
+          "q50": 102.27671982013648,
+          "q90": 102.27671982013648,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135493",
+      "name": "Samanabad",
+      "lat": 31.541983,
+      "lon": 74.298065,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 104.25289723701867,
+          "q50": 104.25289723701867,
+          "q90": 104.25289723701867,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 106.83487444481064,
+          "q50": 106.83487444481064,
+          "q90": 106.83487444481064,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 95.36020485812514,
+          "q50": 95.36020485812514,
+          "q90": 95.36020485812514,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135496",
+      "name": "SOS Johar Town LHR",
+      "lat": 31.4544,
+      "lon": 74.2825,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 109.65618981406328,
+          "q50": 109.65618981406328,
+          "q90": 109.65618981406328,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.85068803720304,
+          "q50": 107.85068803720304,
+          "q90": 107.85068803720304,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.51495343529211,
+          "q50": 97.51495343529211,
+          "q90": 97.51495343529211,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135507",
+      "name": "Model Town, CD Ground",
+      "lat": 31.491676,
+      "lon": 74.313288,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 107.56641938067634,
+          "q50": 107.56641938067634,
+          "q90": 107.56641938067634,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.36891219802463,
+          "q50": 108.36891219802463,
+          "q90": 108.36891219802463,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.38247178366301,
+          "q50": 97.38247178366301,
+          "q90": 97.38247178366301,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135528",
+      "name": "Abdullah Khokhar, House Johar Town",
+      "lat": 31.460056,
+      "lon": 74.280672,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 109.28379567831875,
+          "q50": 109.28379567831875,
+          "q90": 109.28379567831875,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.67393790028059,
+          "q50": 107.67393790028059,
+          "q90": 107.67393790028059,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.2849400744988,
+          "q50": 97.2849400744988,
+          "q90": 97.2849400744988,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6135533",
+      "name": "University of Management and Technology",
+      "lat": 31.4515,
+      "lon": 74.2943,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 109.95219069827574,
+          "q50": 109.95219069827574,
+          "q90": 109.95219069827574,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.37144971152804,
+          "q50": 108.37144971152804,
+          "q90": 108.37144971152804,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.99607709656368,
+          "q50": 97.99607709656368,
+          "q90": 97.99607709656368,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6236626",
+      "name": "Bahria Town ",
+      "lat": 31.378524,
+      "lon": 74.183937,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 113.21120895821281,
+          "q50": 113.21120895821281,
+          "q90": 113.21120895821281,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 105.28222156215452,
+          "q50": 105.28222156215452,
+          "q90": 105.28222156215452,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 96.24034705625229,
+          "q50": 96.24034705625229,
+          "q90": 96.24034705625229,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6318813",
+      "name": "Upper Mall Road LHR",
+      "lat": 31.5418,
+      "lon": 74.3541,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 104.62125334634204,
+          "q50": 104.62125334634204,
+          "q90": 104.62125334634204,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 109.00849479769285,
+          "q50": 109.00849479769285,
+          "q90": 109.00849479769285,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.05797134394975,
+          "q50": 97.05797134394975,
+          "q90": 97.05797134394975,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6318816",
+      "name": "Burki Rd Paragon B LHE",
+      "lat": 31.5332,
+      "lon": 74.4504,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 104.72874979079933,
+          "q50": 104.72874979079933,
+          "q90": 104.72874979079933,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 113.02045486241961,
+          "q50": 113.02045486241961,
+          "q90": 113.02045486241961,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 100.56549277764337,
+          "q50": 100.56549277764337,
+          "q90": 100.56549277764337,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6318817",
+      "name": "DHA Phase 6 B LHE",
+      "lat": 31.4698,
+      "lon": 74.4471,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 108.78625431744122,
+          "q50": 108.78625431744122,
+          "q90": 108.78625431744122,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 113.64869350108445,
+          "q50": 113.64869350108445,
+          "q90": 113.64869350108445,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 102.47939957936198,
+          "q50": 102.47939957936198,
+          "q90": 102.47939957936198,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6318826",
+      "name": "Model Town Link Rd B LHE",
+      "lat": 31.4638,
+      "lon": 74.3154,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 109.3682791347174,
+          "q50": 109.3682791347174,
+          "q90": 109.3682791347174,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.97563492755108,
+          "q50": 108.97563492755108,
+          "q90": 108.97563492755108,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 98.31799965582076,
+          "q50": 98.31799965582076,
+          "q90": 98.31799965582076,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6318842",
+      "name": "Muslim Town LHE B",
+      "lat": 31.5123,
+      "lon": 74.3074,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 106.20389735118165,
+          "q50": 106.20389735118165,
+          "q90": 106.20389735118165,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.75201321660535,
+          "q50": 107.75201321660535,
+          "q90": 107.75201321660535,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 96.55785928195864,
+          "q50": 96.55785928195864,
+          "q90": 96.55785928195864,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6346781",
+      "name": "Icchra Maqbool Rd LHE",
+      "lat": 31.5274,
+      "lon": 74.3113,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 105.26847800797532,
+          "q50": 105.26847800797532,
+          "q90": 105.26847800797532,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.62094796005017,
+          "q50": 107.62094796005017,
+          "q90": 107.62094796005017,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 96.21174918427774,
+          "q50": 96.21174918427774,
+          "q90": 96.21174918427774,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6346783",
+      "name": "Bahria Town B LHE",
+      "lat": 31.37,
+      "lon": 74.1702,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 113.54307357262131,
+          "q50": 113.54307357262131,
+          "q90": 113.54307357262131,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 104.87721620751775,
+          "q50": 104.87721620751775,
+          "q90": 104.87721620751775,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 95.96721244382202,
+          "q50": 95.96721244382202,
+          "q90": 95.96721244382202,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6346785",
+      "name": "Tajpura",
+      "lat": 31.5584,
+      "lon": 74.3998,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 103.79864228226602,
+          "q50": 103.79864228226602,
+          "q90": 103.79864228226602,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 110.45308986566579,
+          "q50": 110.45308986566579,
+          "q90": 110.45308986566579,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.87137185476278,
+          "q50": 97.87137185476278,
+          "q90": 97.87137185476278,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6472254",
+      "name": "Rehmanpura ",
+      "lat": 31.523668,
+      "lon": 74.319444,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 105.56404952983625,
+          "q50": 105.56404952983625,
+          "q90": 105.56404952983625,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.00776466780337,
+          "q50": 108.00776466780337,
+          "q90": 108.00776466780337,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 96.57859633164155,
+          "q50": 96.57859633164155,
+          "q90": 96.57859633164155,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6509914",
+      "name": "DHA Phase 8 Lahore",
+      "lat": 31.500497067407178,
+      "lon": 74.4319484308154,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 107.1156195961164,
+          "q50": 107.1156195961164,
+          "q90": 107.1156195961164,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 112.7375374871812,
+          "q50": 112.7375374871812,
+          "q90": 112.7375374871812,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 100.96706970156804,
+          "q50": 100.96706970156804,
+          "q90": 100.96706970156804,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6551277",
+      "name": "Sina NGO,  Machar Colony",
+      "lat": 31.571931198356047,
+      "lon": 74.3165582549792,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 102.45202708284666,
+          "q50": 102.45202708284666,
+          "q90": 102.45202708284666,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 106.98788453308798,
+          "q50": 106.98788453308798,
+          "q90": 106.98788453308798,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 94.9848143933396,
+          "q50": 94.9848143933396,
+          "q90": 94.9848143933396,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6551466",
+      "name": "Test Location 1",
+      "lat": 31.562349,
+      "lon": 74.333348,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 103.16023323050202,
+          "q50": 103.16023323050202,
+          "q90": 103.16023323050202,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.81505376185801,
+          "q50": 107.81505376185801,
+          "q90": 107.81505376185801,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 95.77833826629676,
+          "q50": 95.77833826629676,
+          "q90": 95.77833826629676,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6551600",
+      "name": "QIE EMERGENCY SERVICE CENTER",
+      "lat": 31.44093,
+      "lon": 74.32252,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 110.90377968125502,
+          "q50": 110.90377968125502,
+          "q90": 110.90377968125502,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 109.68806744722433,
+          "q50": 109.68806744722433,
+          "q90": 109.68806744722433,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 99.27065267731376,
+          "q50": 99.27065267731376,
+          "q90": 99.27065267731376,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6551611",
+      "name": "QIE Indus Plus Pvt. Ltd.",
+      "lat": 31.45346,
+      "lon": 74.3265,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 110.13649756657583,
+          "q50": 110.13649756657583,
+          "q90": 110.13649756657583,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 109.60921686850463,
+          "q50": 109.60921686850463,
+          "q90": 109.60921686850463,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 99.01001760643747,
+          "q50": 99.01001760643747,
+          "q90": 99.01001760643747,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6551671",
+      "name": "service 1",
+      "lat": 31.56238,
+      "lon": 74.33362,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 103.15975696715834,
+          "q50": 103.15975696715834,
+          "q90": 103.15975696715834,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.82494690290928,
+          "q50": 107.82494690290928,
+          "q90": 107.82494690290928,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 95.78536830271095,
+          "q50": 95.78536830271095,
+          "q90": 95.78536830271095,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6551674",
+      "name": "welkin",
+      "lat": 31.56237,
+      "lon": 74.33361,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 103.16034756515391,
+          "q50": 103.16034756515391,
+          "q90": 103.16034756515391,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.82475125068284,
+          "q50": 107.82475125068284,
+          "q90": 107.82475125068284,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 95.78539147717947,
+          "q50": 95.78539147717947,
+          "q90": 95.78539147717947,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6551675",
+      "name": "d83bda1b7edc",
+      "lat": 31.56237,
+      "lon": 74.33356,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 103.16006657281741,
+          "q50": 103.16006657281741,
+          "q90": 103.16006657281741,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.82282457751008,
+          "q50": 107.82282457751008,
+          "q90": 107.82282457751008,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 95.78391810078027,
+          "q50": 95.78391810078027,
+          "q90": 95.78391810078027,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6551676",
+      "name": "welkinhitech.com ",
+      "lat": 31.56237,
+      "lon": 74.33361,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 103.16034756515391,
+          "q50": 103.16034756515391,
+          "q90": 103.16034756515391,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.82475125068284,
+          "q50": 107.82475125068284,
+          "q90": 107.82475125068284,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 95.78539147717947,
+          "q50": 95.78539147717947,
+          "q90": 95.78539147717947,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6551847",
+      "name": "Aga Khan University City Campus",
+      "lat": 31.57002999083784,
+      "lon": 74.32870326274707,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 102.63869432173612,
+          "q50": 102.63869432173612,
+          "q90": 102.63869432173612,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.49074016718282,
+          "q50": 107.49074016718282,
+          "q90": 107.49074016718282,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 95.3986680661444,
+          "q50": 95.3986680661444,
+          "q90": 95.3986680661444,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6551896",
+      "name": "SAMA^Verte-1",
+      "lat": 31.471210029399433,
+      "lon": 74.36510342938885,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 109.33772998014562,
+          "q50": 109.33772998014562,
+          "q90": 109.33772998014562,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 110.79480754676412,
+          "q50": 110.79480754676412,
+          "q90": 110.79480754676412,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 99.7129514986258,
+          "q50": 99.7129514986258,
+          "q90": 99.7129514986258,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6551924",
+      "name": "Hunza - SAMA^Verte-2",
+      "lat": 31.512828080352932,
+      "lon": 74.37256265613674,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 106.65365448225926,
+          "q50": 106.65365448225926,
+          "q90": 106.65365448225926,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 110.28384778269462,
+          "q50": 110.28384778269462,
+          "q90": 110.28384778269462,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 98.576491334244,
+          "q50": 98.576491334244,
+          "q90": 98.576491334244,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552049",
+      "name": " Johar Town",
+      "lat": 31.46011,
+      "lon": 74.280806,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 109.28165733951455,
+          "q50": 109.28165733951455,
+          "q90": 109.28165733951455,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.67823499173319,
+          "q50": 107.67823499173319,
+          "q90": 107.67823499173319,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.28776099725665,
+          "q50": 97.28776099725665,
+          "q90": 97.28776099725665,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552051",
+      "name": "NOVATEX Industry",
+      "lat": 31.46011,
+      "lon": 74.280806,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 109.28165733951455,
+          "q50": 109.28165733951455,
+          "q90": 109.28165733951455,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.67823499173319,
+          "q50": 107.67823499173319,
+          "q90": 107.67823499173319,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.28776099725665,
+          "q50": 97.28776099725665,
+          "q90": 97.28776099725665,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552086",
+      "name": " Johar Town",
+      "lat": 31.459972723856787,
+      "lon": 74.28338092060379,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 109.31431638831172,
+          "q50": 109.31431638831172,
+          "q90": 109.31431638831172,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.78250399020685,
+          "q50": 107.78250399020685,
+          "q90": 107.78250399020685,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.37711458496808,
+          "q50": 97.37711458496808,
+          "q90": 97.37711458496808,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552128",
+      "name": "Cantonment",
+      "lat": 31.538416131298508,
+      "lon": 74.41397438628991,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 104.93530959915462,
+          "q50": 104.93530959915462,
+          "q90": 104.93530959915462,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 111.43696381660614,
+          "q50": 111.43696381660614,
+          "q90": 111.43696381660614,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 99.06961379477481,
+          "q50": 99.06961379477481,
+          "q90": 99.06961379477481,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552135",
+      "name": "College Road",
+      "lat": 31.422751,
+      "lon": 74.274247,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 111.55628121130428,
+          "q50": 111.55628121130428,
+          "q90": 111.55628121130428,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.10658807555238,
+          "q50": 108.10658807555238,
+          "q90": 108.10658807555238,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 98.17926063193904,
+          "q50": 98.17926063193904,
+          "q90": 98.17926063193904,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552136",
+      "name": "Samanabad",
+      "lat": 31.541572,
+      "lon": 74.299352,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 104.28715457574383,
+          "q50": 104.28715457574383,
+          "q90": 104.28715457574383,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 106.89237882737461,
+          "q50": 106.89237882737461,
+          "q90": 106.89237882737461,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 95.41162517691544,
+          "q50": 95.41162517691544,
+          "q90": 95.41162517691544,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552188",
+      "name": "Naseeruddin Road",
+      "lat": 31.56686493372204,
+      "lon": 74.30095432557411,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 102.69142778150585,
+          "q50": 102.69142778150585,
+          "q90": 102.69142778150585,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 106.48255381630594,
+          "q50": 106.48255381630594,
+          "q90": 106.48255381630594,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 94.68545688712096,
+          "q50": 94.68545688712096,
+          "q90": 94.68545688712096,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552189",
+      "name": "DHA Phase 8",
+      "lat": 31.524091123393298,
+      "lon": 74.43520833009752,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 105.54305124803197,
+          "q50": 105.54305124803197,
+          "q90": 105.54305124803197,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 112.52488278812935,
+          "q50": 112.52488278812935,
+          "q90": 112.52488278812935,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 100.31149395998163,
+          "q50": 100.31149395998163,
+          "q90": 100.31149395998163,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552190",
+      "name": "DHA Phase 5 (Hussainy House)",
+      "lat": 31.455554,
+      "lon": 74.409436,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 110.49676729302003,
+          "q50": 110.49676729302003,
+          "q90": 110.49676729302003,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 112.74586294322792,
+          "q50": 112.74586294322792,
+          "q90": 112.74586294322792,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 101.69891451988103,
+          "q50": 101.69891451988103,
+          "q90": 101.69891451988103,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552191",
+      "name": "Sandha Road",
+      "lat": 31.562576,
+      "lon": 74.302177,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 102.97061007961997,
+          "q50": 102.97061007961997,
+          "q90": 102.97061007961997,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 106.60968318620593,
+          "q50": 106.60968318620593,
+          "q90": 106.60968318620593,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 94.85282118552993,
+          "q50": 94.85282118552993,
+          "q90": 94.85282118552993,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552192",
+      "name": "Ravi Road",
+      "lat": 31.602327,
+      "lon": 74.299983,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 100.50883875590425,
+          "q50": 100.50883875590425,
+          "q90": 100.50883875590425,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 105.85545819934508,
+          "q50": 105.85545819934508,
+          "q90": 105.85545819934508,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 93.5975696773358,
+          "q50": 93.5975696773358,
+          "q90": 93.5975696773358,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552193",
+      "name": "Model Town",
+      "lat": 31.49285614271978,
+      "lon": 74.31337382669469,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 107.4916582596075,
+          "q50": 107.4916582596075,
+          "q90": 107.4916582596075,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.35011979462934,
+          "q50": 108.35011979462934,
+          "q90": 108.35011979462934,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.34855497146758,
+          "q50": 97.34855497146758,
+          "q90": 97.34855497146758,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552194",
+      "name": "College Road",
+      "lat": 31.42059,
+      "lon": 74.273646,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 111.68492451019337,
+          "q50": 111.68492451019337,
+          "q90": 111.68492451019337,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.12238431172732,
+          "q50": 108.12238431172732,
+          "q90": 108.12238431172732,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 98.22264904189433,
+          "q50": 98.22264904189433,
+          "q90": 98.22264904189433,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552195",
+      "name": "Gulberg III",
+      "lat": 31.507035646313753,
+      "lon": 74.33861687959352,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 106.77753048666686,
+          "q50": 106.77753048666686,
+          "q90": 106.77753048666686,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 109.0699149842679,
+          "q50": 109.0699149842679,
+          "q90": 109.0699149842679,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.70156046219681,
+          "q50": 97.70156046219681,
+          "q90": 97.70156046219681,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552196",
+      "name": "Cantonment",
+      "lat": 31.54580215057569,
+      "lon": 74.37949611242556,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 104.5174182412585,
+          "q50": 104.5174182412585,
+          "q90": 104.5174182412585,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 109.91441107703552,
+          "q50": 109.91441107703552,
+          "q90": 109.91441107703552,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 97.69116549642075,
+          "q50": 97.69116549642075,
+          "q90": 97.69116549642075,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552197",
+      "name": "Sherwani Town",
+      "lat": 31.421338655580513,
+      "lon": 74.34755665864442,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 112.43194295016336,
+          "q50": 112.43194295016336,
+          "q90": 112.43194295016336,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 111.05601875585099,
+          "q50": 111.05601875585099,
+          "q90": 111.05601875585099,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 100.74890254005311,
+          "q50": 100.74890254005311,
+          "q90": 100.74890254005311,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552198",
+      "name": "Thokar Niaz Baig",
+      "lat": 31.471944,
+      "lon": 74.237377,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 108.15228738140006,
+          "q50": 108.15228738140006,
+          "q90": 108.15228738140006,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 105.7488147349917,
+          "q50": 105.7488147349917,
+          "q90": 105.7488147349917,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 95.51450577015851,
+          "q50": 95.51450577015851,
+          "q90": 95.51450577015851,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552199",
+      "name": "Rehmanpura Colony",
+      "lat": 31.52117257202131,
+      "lon": 74.31511958189674,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 105.69339791910265,
+          "q50": 105.69339791910265,
+          "q90": 105.69339791910265,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.88642807351698,
+          "q50": 107.88642807351698,
+          "q90": 107.88642807351698,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 96.52289405701531,
+          "q50": 96.52289405701531,
+          "q90": 96.52289405701531,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552222",
+      "name": "Shalimar Town",
+      "lat": 31.575102480512136,
+      "lon": 74.45149215601434,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 102.07866311357445,
+          "q50": 102.07866311357445,
+          "q90": 102.07866311357445,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 112.59014353361717,
+          "q50": 112.59014353361717,
+          "q90": 112.59014353361717,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 99.26914437558791,
+          "q50": 99.26914437558791,
+          "q90": 99.26914437558791,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552223",
+      "name": "IEEE, Punjab University, LHR",
+      "lat": 31.497152,
+      "lon": 74.29615,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 107.07938341469037,
+          "q50": 107.07938341469037,
+          "q90": 107.07938341469037,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 107.59506151260562,
+          "q50": 107.59506151260562,
+          "q90": 107.59506151260562,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 96.66763352750182,
+          "q50": 96.66763352750182,
+          "q90": 96.66763352750182,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552224",
+      "name": "Raiwind",
+      "lat": 31.297816,
+      "lon": 74.22313,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 118.58947826895842,
+          "q50": 118.58947826895842,
+          "q90": 118.58947826895842,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 108.30703167952929,
+          "q50": 108.30703167952929,
+          "q90": 108.30703167952929,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 99.89972194066097,
+          "q50": 99.89972194066097,
+          "q90": 99.89972194066097,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552245",
+      "name": "Bahria Town ",
+      "lat": 31.377717942856773,
+      "lon": 74.18643681875244,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 113.28977137744546,
+          "q50": 113.28977137744546,
+          "q90": 113.28977137744546,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 105.39708807215932,
+          "q50": 105.39708807215932,
+          "q90": 105.39708807215932,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 96.35174916650243,
+          "q50": 96.35174916650243,
+          "q90": 96.35174916650243,
+          "category_median": "unhealthy"
+        }
+      ]
+    },
+    {
+      "point_id": "station:6552252",
+      "name": "Depot Road",
+      "lat": 31.443307974589764,
+      "lon": 74.32146974842902,
+      "is_reference": false,
+      "horizons": [
+        {
+          "lead_h": 24,
+          "q10": 110.7404892931393,
+          "q50": 110.7404892931393,
+          "q90": 110.7404892931393,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 48,
+          "q10": 109.6015511569686,
+          "q50": 109.6015511569686,
+          "q90": 109.6015511569686,
+          "category_median": "unhealthy"
+        },
+        {
+          "lead_h": 72,
+          "q10": 99.16061420570765,
+          "q50": 99.16061420570765,
+          "q90": 99.16061420570765,
+          "category_median": "unhealthy"
+        }
+      ]
+    }
+  ],
+  "advisory": {
+    "category": "unhealthy",
+    "notes": [
+      "mask_note"
+    ]
+  },
+  "provenance": {
+    "sources": [
+      {
+        "id": "openaq",
+        "status": "ok",
+        "as_of_utc": null
+      },
+      {
+        "id": "cams_global",
+        "status": "ok",
+        "as_of_utc": "2026-12-18T12:00:00+00:00"
+      }
+    ]
+  },
+  "disclaimer_key": "research_only",
+  "valid_until_utc": "2026-12-20T06:00:00Z",
+  "basis": {
+    "n_panel": 120,
+    "n_reference": 1,
+    "n_lowcost": 119,
+    "aggregation": "mean"
+  }
+}
